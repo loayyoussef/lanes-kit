@@ -2,7 +2,7 @@
 
 Templates, prompts and skills for running several Claude Code sessions on one project: one hub you talk to, and a lane for each job.
 
-Read the article: ARTICLE LINK (add once the post is published)
+Read the article: https://louxd.substack.com/p/lanes-how-i-orchestrate-ai-agents
 
 ## What is in it
 
